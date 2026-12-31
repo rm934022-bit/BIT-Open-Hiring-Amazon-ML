@@ -1,0 +1,31 @@
+order_id,city,size,units,unit_price
+T01,Tirupur,M,20,180
+T02, erode ,l,12,200
+T03,Coimbatore,XL,15,220
+T04,Tiruppur,Small,16,160
+T05,Salem,M,8,180
+T06,Erode,L,10,200
+T07,Tirupur,XL,14,220
+T08,Coimbatore,M,18,180
+T09,,small,11,160
+T10,SALEM,l,9,200
+T11,Erode,M,25,180
+T12,Tiruppur,XL,12,220
+T13,Coimbatore, S ,16,160
+T14,Salem,L,23,200
+T15,Erode,M,20,180
+T16,Tirupur,S,18,160
+T17,Coimbatore,XL,21,220
+T18,Salem,S,14,160
+T19,Tiruppur,Medium,11,180
+T20,Erode,XL,22,220
+T21,Tiruppur,L,13,200
+T22,Coimbatore,medium,18,180
+T23,Salem,Large,15,200
+T24,Erode,S,19,160
+T05,Salem,M,8,180
+T10,Salem,L,9,200
+T25,Erode,L,,200
+T26,Salem,XL,0,220
+T27,Tiruppur,S,10,unknown
+T28,Coimbatore,M,3.5,180
